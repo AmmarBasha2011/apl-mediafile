@@ -1,20 +1,20 @@
 {
-  "name": "mediafile",
-  "package": "mediafile",
-  "version": "1.0.0",
-  "title": "مكتبة mediafile — مكتبة mediafile للغة APL للغة APL",
-  "description": "مكتبة mediafile للغة APL. كلمات عربية للغة APL تلف حزمة mediafile.",
-  "entry": "mediafile_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mediafile"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mediafile"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mediafile"
+ "name": "mediafile",
+ "package": "mediafile",
+ "version": "1.0.0",
+ "title": "مكتبة mediafile للغة APL",
+ "description": "مكتبة mediafile للغة APL. كلمات عربية للغة APL تلف حزمة mediafile.",
+ "entry": "mediafile_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mediafile"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mediafile"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mediafile"
 }
